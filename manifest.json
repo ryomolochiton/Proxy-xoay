@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Proxy Rotator (Key Xoay)",
+  "version": "1.0.0",
+  "description": "Kết nối proxy và xoay IP bằng Key Xoay.",
+  "permissions": [
+    "proxy",
+    "storage",
+    "alarms",
+    "webRequest",
+    "webRequestAuthProvider"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://proxy.androidmodvip.io.vn/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Proxy Rotator" }
+}

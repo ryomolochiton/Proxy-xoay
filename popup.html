@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">P</div>
+      <div>
+        <h1>Proxy Rotator</h1>
+        <span class="sub">Key Xoay v3</span>
+      </div>
+    </div>
+    <div id="status" class="pill off"><i></i><span>Ngắt</span></div>
+  </header>
+
+  <section class="card">
+    <label class="lbl">Key xoay</label>
+    <div class="field">
+      <input id="key" type="password" placeholder="Dán key của bạn...">
+      <button id="eye" class="icon" title="Hiện/ẩn">👁</button>
+    </div>
+
+    <label class="lbl">Giao thức</label>
+    <div class="segmented" id="scheme">
+      <button data-v="http" class="on">HTTP</button>
+      <button data-v="https">HTTPS</button>
+      <button data-v="socks5">SOCKS5</button>
+    </div>
+  </section>
+
+  <section class="card info" id="infoCard">
+    <div class="proxy-row">
+      <div>
+        <span class="tag">PROXY</span>
+        <div id="pProxy" class="mono big">—</div>
+      </div>
+      <button id="copy" class="icon" title="Sao chép">⧉</button>
+    </div>
+    <div class="grid">
+      <div><span class="tag">Vị trí</span><b id="pLoc">—</b></div>
+      <div><span class="tag">Nhà mạng</span><b id="pIsp">—</b></div>
+      <div><span class="tag">Xoay lúc</span><b id="pLast">—</b></div>
+      <div><span class="tag">Chờ</span><b id="pWait" class="wait">—</b></div>
+    </div>
+    <div class="bar"><span id="barFill"></span></div>
+  </section>
+
+  <div class="actions">
+    <button id="btnRotate" class="btn primary"><span>⟳</span> Xoay IP</button>
+    <button id="btnCheck" class="btn ghost">Thông tin</button>
+  </div>
+  <div class="actions">
+    <button id="btnConnect" class="btn ok">Kết nối</button>
+    <button id="btnDisconnect" class="btn danger">Ngắt</button>
+  </div>
+
+  <section class="card auto-row">
+    <div>
+      <b>Tự xoay</b>
+      <div class="sub">Mỗi <input id="interval" type="number" min="1" value="5"> phút</div>
+    </div>
+    <label class="switch"><input id="auto" type="checkbox"><span></span></label>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
